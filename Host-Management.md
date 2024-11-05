@@ -164,11 +164,3 @@ Weekly checks:
 ## Additional Resources
 
 * [X-UI Documentation](https://github.com/MHSanaei/3x-ui)
-
-## Support
-
-Need help? Contact support through:
-* Issue tickets
-* Admin contact
-* Knowledge base
-
