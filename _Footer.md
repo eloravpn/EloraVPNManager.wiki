@@ -1,5 +1,6 @@
-### Contact Support
-For additional assistance:
-* Create support ticket
-* Contact system administrator
-* Check system logs
+## Support
+
+Need help? Contact support through:
+* Issue tickets
+* Admin contact
+* Knowledge base
