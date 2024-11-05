@@ -113,61 +113,6 @@ When editing a user, you can modify:
 * Underscores cannot be at start/end
 * Must be unique in system
 
-### API Endpoints
-
-#### Create User
-```http
-POST /users/
-```
-
-#### Modify User
-```http
-PUT /users/{user_id}
-```
-
-#### Get User
-```http
-GET /users/{user_id}
-```
-
-#### Delete User
-```http
-DELETE /users/{user_id}
-```
-
-#### List Users
-```http
-GET /users/
-```
-
-Query Parameters:
-* `offset`: Pagination offset
-* `limit`: Results per page
-* `sort`: Sorting options
-* `enable`: Filter by status
-* `is_debt`: Show users with debt
-* `q`: Search query
-
-### Database Schema
-
-Key fields in the User model:
-```sql
-id: Integer (Primary Key)
-username: String(128)
-first_name: String(128)
-last_name: String(128)
-telegram_chat_id: BigInteger
-telegram_username: String(128)
-phone_number: String(128)
-email_address: String(128)
-balance: BigInteger
-enable: Boolean
-banned: Boolean
-force_join_channel: Boolean
-created_at: DateTime
-modified_at: DateTime
-```
-
 ### Related Features
 * Account Management
 * Order History
@@ -199,40 +144,3 @@ modified_at: DateTime
 3. Rate limiting on API endpoints
 4. Access control checks
 5. Audit logging
-
----
-
-## Common Issues and Solutions
-
-### Username Issues
-* **Problem**: Invalid username format
-* **Solution**: Ensure username follows the pattern: ^(?=\w{3,32}\b)[a-zA-Z0-9]+(?:_[a-zA-Z0-9]+)*$
-
-### Balance Management
-* **Problem**: Incorrect balance display
-* **Solution**: Use `balance_readable` property for formatted display
-
-### Telegram Integration
-* **Problem**: Duplicate Telegram username
-* **Solution**: Verify uniqueness before assignment
-
-## Support and Maintenance
-
-### Regular Tasks
-- [ ] User database backup
-- [ ] Balance reconciliation
-- [ ] Account status review
-- [ ] Security audit
-- [ ] Performance monitoring
-
-### Contact Support
-For additional assistance:
-* Create support ticket
-* Contact system administrator
-* Check system logs
-
----
-
-_Last updated: [Current Date]_
-
-**Note:** Keep this documentation updated with system changes.
